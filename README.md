@@ -1,0 +1,1 @@
+PluginBoard redesigns the plugin settings page with a compact toolbar, a grid of filters, and full-width plugin tiles. Each tile has a favorite star, settings, website and source code buttons, and an enable switch. It also adds a collapsible Required Plugins section and a filter reset button.
